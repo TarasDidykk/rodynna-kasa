@@ -1,5 +1,5 @@
 // Зберігає оболонку програми (іконки, заставку), щоб вона відкривалась швидко.
-const CACHE = 'kasa-shell-v2';
+const CACHE = 'kasa-shell-v3';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
